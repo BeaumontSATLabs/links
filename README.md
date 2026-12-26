@@ -1,15 +1,7 @@
 # Beaumont SAT Labs
 
-A responsive, buildless landing page for the Beaumont SAT Labs resource hub. The provided logos are preserved as SVG assets. The primary calls to action open the provided OneDrive folder directly in a new tab.
+Responsive, buildless implementation of the supplied Figma mockup. The page uses the original Figma graphics, exact yellow/black/gray palette, locally hosted Workbench and Roboto Flex, and working links to OneDrive and the two Schoolhouse profiles.
 
-## Run locally
+Deploy the root of `main` with GitHub Pages. No build or dependencies are required.
 
-Open `index.html` directly, or run `python3 -m http.server 8000` from this directory and open http://localhost:8000.
-
-## Deploy with GitHub Pages
-
-Push this directory's contents into your repository root, then choose your main branch and root directory as the Pages source in GitHub's Pages settings. No build step is required.
-
-## Content
-
-The page avoids inventing dates, enrollment details, or contact information. Edit the OneDrive links in `index.html` if the folder changes. Folder access is determined by its OneDrive permissions; check the link with a student account before sharing the site.
+To run locally, open `index.html` or run `python3 -m http.server 8000` in this directory. The font licenses are included in `assets/`.
